@@ -1,12 +1,29 @@
 <h1 align="center">Hi 👋, I'm Abd El-Latif</h1>
-<h3 align="center">A passionate Software Engineer from Egypt</h3>
+<h3 align="center">Senior software engineer from Egypt, building Rails and PostgreSQL backends</h3>
 <img align="right" alt="img" width="400px" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
-- 💬 let's just have a small tech talk. 
+- 🔧 Contributor to Forem, Basecamp's Lexxy, GoodJob and Openship
 
 - 📫 How to reach [**me**](mailto:me@aabdellatif.com)
 
 - 📄 Know more about [My Experiences](https://aabdellatif.com/Ahmed%20Abd%20El-Latif.pdf)
+
+<br clear="right"/>
+
+### Upstream work (merged)
+
+- **[Forem](https://github.com/forem/forem/pulls?q=is%3Apr+is%3Amerged+author%3Aa-abdellatif98)**, 11 PRs: stop pending org invitees getting member privileges ([#23899](https://github.com/forem/forem/pull/23899)), Mermaid diagrams ([#23764](https://github.com/forem/forem/pull/23764)), GitHub-style alert blocks ([#23847](https://github.com/forem/forem/pull/23847)), co-author notifications ([#23803](https://github.com/forem/forem/pull/23803))
+- **[Lexxy](https://github.com/basecamp/lexxy/pulls?q=is%3Apr+is%3Amerged+author%3Aa-abdellatif98)** (Basecamp's rich text editor for Rails), 5 PRs: caret, link, paste, Turbo cache and CSS specificity fixes
+- **[GoodJob](https://github.com/bensheldon/good_job/pull/1810)**: queue-scoped index for the dequeue candidate query
+- **[Openship](https://github.com/oblien/openship/pulls?q=is%3Apr+is%3Amerged+author%3Aa-abdellatif98)**, 5 PRs: Ruby build recipe for Rails apps ([#469](https://github.com/oblien/openship/pull/469)), keep `storage/` across redeploys ([#468](https://github.com/oblien/openship/pull/468)), runtime roles ([#976](https://github.com/oblien/openship/pull/976))
+
+In review: [rails/rails#58801](https://github.com/rails/rails/pull/58801) (treat a statement stacked after a read as a write query) and Ractor-safety fixes for alba, ice_cube, countries, browser and publicsuffix.
+
+### Gems and tools
+
+- [**ff1**](https://github.com/a-abdellatif98/ff1_gem): NIST SP 800-38G FF1 format-preserving encryption for Ruby ([RubyGems](https://rubygems.org/gems/ff1))
+- [**script_tracker**](https://github.com/a-abdellatif98/script_tracker): migration-like runner for one-off Rails scripts, with tracking, transactions and logging ([RubyGems](https://rubygems.org/gems/script_tracker))
+- [**db-migration-guard**](https://github.com/a-abdellatif98/db-migration-guard): Claude Code plugin that catches dangerous migration patterns before they reach production
 
 
 <h3 align="left">Connect with me:</h3>
